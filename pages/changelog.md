@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Added log in screen.
 - Added support for GNU/Linux and MacOS (untested).
 - Added player and ship movement verification.
+- Added radar tracking for player, corpses and items.
 
 ### Changed
 
@@ -27,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Reworked tutorial.
 - Use crunch compression to reduce size and improve loading speeds.
 - Split coordinate system into solar system space and local space.
+- Rebalanced radar ranges.
 
 ### Fixed
 
