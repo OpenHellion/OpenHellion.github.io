@@ -25,11 +25,9 @@ git clone https://github.com/OpenHellion/OpenHellion
 ```
 
 ## 2. Setup Unity and Wwise
-Download and install [Unity Hub](https://unity.com/), the [Audiokinetic launcher](https://www.audiokinetic.com/en/wwise/overview/), and [latest version of dotnet 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) from their official websites. Download the Unity version described on the [OpenHellion git repository](https://github.com/OpenHellion/OpenHellion) using Unity Hub. Do not use Unity Hub to open the Client first time as it does not download the correct files required for audio.
+Download and install [Unity Hub](https://unity.com/) and the [Audiokinetic launcher](https://www.audiokinetic.com/en/wwise/overview/) from their official websites. Download the Unity version described on the [OpenHellion git repository](https://github.com/OpenHellion/OpenHellion) using Unity Hub. Do not use Unity Hub to open the Client first time as we need to open the game in the Audiokinetic launcher first.
 
 Create an Audiokinetic account and apply for a modding licence on [their website](https://www.audiokinetic.com/en/profile/school/6808/). This is free and you should get your licence within two working days.
-
-Before you open the game, run `dotnet build Server/` in the `OpenHellion` folder once. This builds dependencies the server needs to run.
 
 Log in on the Audiokinetic launcher, and open the Unity tab. Locate the `Client` subfolder under the install you downloaded on the last step, and after some time it will appear in the list. Then download the Wwise SDK version required by the project in the `Wwise` tab. Open the Wwise project to test if the Wwise is installed.
 
@@ -51,23 +49,6 @@ Finally, open the Unity editor using the Audiokinetic launcher. This will take s
 Download the [latest version of dotnet 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and install it.
 
 Run the server using `dotnet run` in the `Server` folder, located inside of the `OpenHellion` folder you downloaded in step 1. Dependencies should be installed by itself, which will cause the first compile to be slow.
-
-### Set up main server (deprecated)
-OpenHellion also supports cases where you may want to host multiple servers at once or want strong authentification. **Main server is being phased out, see [https://github.com/OpenHellion/Nakama/issues/3#issue-4558069828](https://github.com/OpenHellion/Nakama/issues/3#issue-4558069828).**
-
-Make sure [Node.js](https://nodejs.org/en), [Docker](https://www.docker.com/), and [Docker Compose](https://docs.docker.com/compose/install) are installed.
-
-Download the main server from [https://github.com/OpenHellion/Nakama](https://github.com/OpenHellion/Nakama).
-
-Open the folder and edit `http_key` to a long secret key of your liking. This will be the key that lets servers register with your main server. **Make sure it is not leaked, and change often**.
-
-Run the main server using `node run serve` in the folder you downloaded.
-
-For server owners, open `Server/GameServer.ini`, remove the `offline_mode` setting, and set your `http_key`.
-
-For players, they neeed to remove `offline_mode` from `Preferences.ini`, and configure `main_server_ip` and optionally `main_server_port` to where you are hosting your main server.
-
-You may optionally also set `main_server_key` if you want extra security (this requires setting `socket.server_key` in the main server config).
 
 ## 4. Troubleshooting
 If these steps were followed correctly, OpenHellion should compile fine.

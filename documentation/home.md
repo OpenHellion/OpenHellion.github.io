@@ -9,8 +9,6 @@ The OpenHellion project documentation aims to explain how the project is put tog
 Parts of the documentation may be outdated. If so, you can propose pull requests on [GitHub](https://github.com/OpenHellion/OpenHellion.github.io/tree/main/documentation).
 
 ## In overview
-The project contains three major parts: [the client](client-overview), [the server](server-overview), and the main server. These three communicate with each other through several different means: direct client/server communication, Nakama's own library/API, and Nakama REST RPCs, as explained in the [Client-server communication](clientserver-overview) article.
+The project contains two parts: [the client](client-overview) and [the server](server-overview).
 
 These pages are for more techical users wanting to get a more under-the-hood understanding of how the game works.
-
-![A diagram of the OpenHellion server-client architecture.](res/ClientArchitecture.drawio.svg)

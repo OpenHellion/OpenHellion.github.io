@@ -6,24 +6,18 @@ docs:
         url: /documentation/home
       - title: "Installation and setup"
         url: /documentation/installation-setup
+      - title: "Level design"
+        url: /documentation/level-design
   - title: Overview of different systems
     children:
-      - title: "Rules and norms"
-        url: /documentation/rules
-      - title: "Client-Server Communication"
-        url: /documentation/clientserver-overview
-      - title: "Client architecture"
+      - title: "OpenHellion client"
         url: /documentation/client-overview
-      - title: "Server architecture"
+      - title: "OpenHellion server"
         url: /documentation/server-overview
       - title: "Debugging features"
         url: /documentation/debugging-features
   - title: Client deep-dive
     children:
-      - title: "Scene descriptions"
-        url: /documentation/scene-description
-      - title: "Subsystems"
-        url: /documentation/subsystems
       - title: "Loading artificial bodies"
         url: /documentation/client-loading
       - title: "GUI overview"
@@ -34,10 +28,10 @@ docs:
         url: /documentation/space-objects
       - title: "Stations"
         url: /documentation/stations
-      - title: "Level design"
-        url: /documentation/level-design
       - title: "World space and local space"
         url: /documentation/world-local-space
+      - title: "Spawn rules"
+        url: /documentation/spawn-rules
 
 # Top navigation.
 main:
@@ -49,5 +43,7 @@ main:
     url: https://github.com/OpenHellion
   - title: "Discord"
     url: https://discord.gg/NqhQMfbjxW
+  - title: "Changelog"
+    url: /pages/changelog
   - title: "About"
     url: /pages/about

@@ -10,8 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- Added main server based on Nakama.
-- Added multiplayer without depending on Steam.
+- Added multiplayer without depending on Steam and main server.
 - Added log in screen.
 - Added support for GNU/Linux and MacOS (untested).
 - Added player and ship movement verification.
@@ -25,15 +24,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Switched to a higher-resolution skybox.
 - Keep player stabilisation always on.
 - Made game window resizable.
-- Reworked tutorial.
 - Use crunch compression to reduce size and improve loading speeds.
 - Split coordinate system into solar system space and local space.
-- Rebalanced radar ranges.
+- Rebalanced radar ranges using dynamic formulas.
 
 ### Fixed
 
 - Fixed integration with Discord and Steam.
+- Fixed infinite falling bug.
 - Fixed common desyncs.
+- Fixed network message unreliability.
+- Fixed random disconnects.
 - Fixed countless small bugs.
 
 ### Removed
