@@ -1,6 +1,8 @@
 title: OpenHellion
 description: OpenHellion website.
 remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+plugins:
+  - jekyll-include-cache
 url: https://openhellion.github.io/
 repository: "OpenHellion/openhellion.github.io"
 github_username:  OpenHellion
