@@ -10,7 +10,7 @@ Not long after the shutdown, Hellion Rescue Project (HRP) was started to fix bug
 
 We have a [roadmap](https://github.com/orgs/OpenHellion/projects/4/views/6) for some of the features we wish to implement, and our [GitHub](https://github.com/OpenHellion) is open for anyone to audit, study and propose changes.
 
-In December 2022, Zero Gravity Games was liquidated. This has resulted in uncertainty around the ownership of the intellectual property. This project is non-commercial and voluntary, and since a legitimate copy is almost impossible to get ahold of, we do not consider this project illegal. In the case a rightholder consider their rights infringed, they can contact us on [Discord](https://discord.gg/NqhQMfbjxW).
+In December 2022, Zero Gravity Games was liquidated. This has resulted in uncertainty around the ownership of the intellectual property. This project is non-commercial and voluntary, and since a legitimate copy is almost impossible to get ahold of, we do not consider this project illegal. In the case a rightholder consider their rights infringed, they can contact us on [Discord](https://discord.gg/cMFF7NFxm).
 
 ## How does OpenHellion differ from other projects?
 OpenHellion is a full reconstruction of the original game, based upon a decompiled version of the latest Hellion release that can be downloaded and played without the need to own the game on Steam. This is a significant advantage as the original game is almost impossible to gain access to if you didn't get it before development stopped.

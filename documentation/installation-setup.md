@@ -56,4 +56,4 @@ If these steps were followed correctly, OpenHellion should compile fine.
 ### Wwise is placed at a path that has a space in it
 Simply reinstall Wwise in a directory that has no spaces in its path.
 
-Please take contact on the Discord if you have issues: [https://discord.gg/9nGWgQ8Uyf](https://discord.gg/9nGWgQ8Uyf)
+Please take contact on the Discord if you have issues: [https://discord.gg/cMFF7NFxm](https://discord.gg/cMFF7NFxm)

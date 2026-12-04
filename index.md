@@ -7,7 +7,7 @@ layout: splash
 
 [OpenHellion](pages/about) is a multiplayer RPG and sandbox set in space. You're a part of a mission-gone-wrong to colonise the nearest star. The goal is to survive in space, and to do such you need to follow a series of quests; these will guide you through the core concepts of the game. The game is also an open-world sandbox game, and allows you to build and manage your own space stations and ships.
 
-The project is organised as a open-source effort, and contributions are therefore essential to the project. [Join our Discord](https://discord.gg/NqhQMfbjxW) to connect with the community and to learn more about the project.
+The project is organised as a open-source effort, and contributions are therefore essential to the project. [Join our Discord](https://discord.gg/cMFF7NFxm) to connect with the community and to learn more about the project.
 
 ---
 
