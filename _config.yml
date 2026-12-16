@@ -1,5 +1,5 @@
 title: OpenHellion
-description: "OpenHellion is a free, open-source distribution of HELLION, the multiplayer space survival game by Zero Gravity."
+description: "OpenHellion is a free, open-source reconstruction of HELLION, the multiplayer space survival game by Zero Gravity."
 og_image: /res/social-preview.jpg
 remote_theme: "mmistakes/minimal-mistakes@4.28.0"
 plugins:

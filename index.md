@@ -4,9 +4,9 @@ description: "A free and open-source reconstruction of ZeroGravity's HELLION. Bu
 layout: splash
 ---
 
-# OpenHellion - the open-source space survival sandbox
-
 ![A photo showing the main menu of the Hellion game. There are buttons on the left: Single Player, Multiplayer, Settings, Latest News, Quit. In the bottom left corner there are two buttons: Join Discord, Gamepedia. In the top left there is a large logo with the text: HELLION.](res/main-screen.jpg){: .align-center}
+
+# OpenHellion - the open-source space survival sandbox
 
 [OpenHellion](pages/about) is a multiplayer sandbox set in space. You're a part of a mission-gone-wrong to colonise the nearest star. The goal is to survive in space, and to do such you need to follow a series of quests; these will guide you through the core concepts of the game. The game is also an open-world sandbox game, and allows you to build and manage your own space stations and ships.
 
