@@ -31,3 +31,7 @@ Extract the downloaded zip-file into its own folder, and open the provided `Game
 Run `HellionServer.exe` and the server should start on the port you provided in `GameServer.ini`.
 
 > If you want to play with friends, you will have to either [port forward](https://portforward.com/) or set up a mesh VPN.
+
+## 3. Connect to the server
+
+If you are hosting the server on the same computer or network, it should show up in the server list screen automatically.

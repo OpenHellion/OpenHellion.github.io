@@ -45,7 +45,7 @@ Open the project in Wwise, set your platform in the dropdown in the upper-left c
 Finally, open the Unity editor using the Audiokinetic launcher. This will take some time depending on the speed of your computer because this step imports all files and compiles the code, something that will increase the size of your installation.
 
 ## 3. Building the server (works on linux)
-Download the [latest version of dotnet 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and install it.
+Download the [latest version of dotnet 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and install it.
 
 Run the server using `dotnet run` in the `Server` folder, located inside of the `OpenHellion` folder you downloaded in step 1. Dependencies should be installed by itself, which will cause the first compile to be slow.
 

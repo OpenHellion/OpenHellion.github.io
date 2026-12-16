@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Updated to Unity 6.3.
+- Updated client to Unity 6.3 and server to dotnet 10.
 - Make use of better text rendering features.
 - Rewrote networking from scratch.
 - Switched to a higher-resolution skybox.
@@ -31,6 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Star dust shows when accelerating instead of at selected radar target.
 - Pivots and objects they contain no longer share guid.
 - Switched out Bullet physics with Jitter2.Double.
+- Make respawn not need to load the world from scratch (respawning in same ship is almost instant).
 
 ### Fixed
 
@@ -39,7 +40,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed common desyncs.
 - Fixed network message unreliability.
 - Fixed random disconnects.
-- Fixed countless small bugs.
 - Fixed main menu being loaded in backgrounde even when in game.
 - Fixed vent sound.
 - Fixed jumping off ladder in 0G disabling jetpack.
@@ -48,14 +48,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed differences between server and client in euler angles calculation.
 - Fixed server main loop watcher.
 - Fix orbit teleporting vessel to the other side of the celestial body on flybys.
-- Fix respawn disconnecting you from the game.
+- Fixed missing references in scenes.
+- Fixed countless small bugs.
 
 ### Removed
 
 - Removed singleplayer.
 - Removed proprietary third-party dependencies.
-- Removed server browser.
 - Removed broken volumetric lighting.
-- Removed client side orbit simulations (authoratative server).
+- Removed client side orbit simulations.
 
 Based on Hellion 0.5.2.
