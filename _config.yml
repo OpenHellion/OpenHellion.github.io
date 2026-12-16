@@ -10,6 +10,8 @@ repository: "OpenHellion/openhellion.github.io"
 github_username:  OpenHellion
 
 minimal_mistakes_skin: "dirt"
+atom_feed:
+  hide: true
 
 include: ["pages", "documentation", "_posts" ]
 encoding: "utf-8"
