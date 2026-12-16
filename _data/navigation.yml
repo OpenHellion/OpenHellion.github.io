@@ -31,15 +31,11 @@ docs:
 
 # Top navigation.
 main:
-  - title: "Home"
-    url: /
   - title: "Documentation"
     url: /documentation/home
-  - title: "GitHub"
-    url: https://github.com/OpenHellion
-  - title: "Discord"
-    url: https://discord.gg/mwERRgGyTv
   - title: "Changelog"
     url: /pages/changelog
+  - title: "FAQ"
+    url: /pages/faq
   - title: "About"
     url: /pages/about

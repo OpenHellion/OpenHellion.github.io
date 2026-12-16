@@ -8,8 +8,11 @@ This guide will help you download the game and set up your server.
 > Although the game is very much playable, it is still in pre-release. Only play with people you trust, as security cannot be guaranteed. Authentification works by hashing your self-chosen username, so other people can easily log into your "account".
 
 ## Minimum requirements
-* 2 GB of disk space
+
+* 3 GB of disk space
 * 6 GB of RAM
+* CPU @ 4 GHz & 4 cores
+* Vulkan or DirectX 11 support
 
 Any relatively modern desktop CPU and graphics card should work. OpenHellion is more optimised than the original game, with the most gain for newer devices.
 
