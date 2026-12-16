@@ -1,5 +1,6 @@
 ---
 title: Installation and setup
+description: "How to download and play OpenHellion, including setting up a HELLION server."
 ---
 
 This guide will help you download the game and set up your server.

@@ -1,9 +1,11 @@
 title: OpenHellion
-description: OpenHellion website.
+description: "OpenHellion is a free, open-source distribution of HELLION, the multiplayer space survival game by Zero Gravity."
+og_image: /res/social-preview.jpg
 remote_theme: "mmistakes/minimal-mistakes@4.28.0"
 plugins:
   - jekyll-include-cache
-url: https://openhellion.github.io/
+  - jekyll-sitemap
+url: https://openhellion.github.io
 repository: "OpenHellion/openhellion.github.io"
 github_username:  OpenHellion
 

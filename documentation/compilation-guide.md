@@ -1,5 +1,6 @@
 ---
 title: Compilation guide
+description: "How to compile OpenHellion's client and server from source by setting up Unity, Wwise and dotnet."
 ---
 
 This article will teach you how to compile the game from source to be able to contribute or build your own experience.

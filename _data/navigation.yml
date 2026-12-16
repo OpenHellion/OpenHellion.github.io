@@ -6,24 +6,18 @@ docs:
         url: /documentation/home
       - title: "Installation and setup"
         url: /documentation/installation-setup
-      - title: "Configuring OpenHellion"
-        url: /documentation/configuring
   - title: Contributing and modding
     children:
       - title: "Compilation guide"
         url: /documentation/compilation-guide
       - title: "OpenHellion client"
         url: /documentation/client-overview
-      - title: "OpenHellion server"
-        url: /documentation/server-overview
       - title: "Debugging features"
         url: /documentation/debugging-features
       - title: "Level design"
         url: /documentation/level-design
       - title: "Stations"
         url: /documentation/stations
-      - title: "Spawn rules"
-        url: /documentation/spawn-rules
   - title: Theoretical overview
     children:
       - title: "Loading artificial bodies"

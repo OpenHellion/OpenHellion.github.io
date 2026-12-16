@@ -1,5 +1,6 @@
 ---
 title: Features/changelog
+description: "New features, changes and fixes in OpenHellion compared against ZeroGravity's original HELLION."
 ---
 
 All notable changes to this project will be documented in this file.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://openhellion.github.io/sitemap.xml
