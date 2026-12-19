@@ -1,12 +1,14 @@
 ---
-title: "OpenHellion - the open-source space survival sandbox"
+title: "OpenHellion - the open-source space survival sandbox game"
 description: "A free and open-source reconstruction of ZeroGravity's HELLION. Build stations, explore quests, and survive in space."
 layout: splash
 ---
 
 # OpenHellion - the open-source space survival sandbox
 
-[OpenHellion](pages/about) is a multiplayer sandbox set in space. You're a part of a mission-gone-wrong to colonise the nearest star. The goal is to survive in space, and to do such you need to follow a series of quests; these will guide you through the core concepts of the game. The game is also an open-world sandbox game, and allows you to build and manage your own space stations and ships.
+[OpenHellion](pages/about) is an open-source reconstruction of Zero Gravity's HELLION game, a hardcore multiplayer open-world sandbox set in space, that allows you to build and manage your own space stations and ships.
+
+You're part of a mission-gone-wrong to colonise the nearest star. The goal is to survive in a harsh space environment on limited resources. Build space stations for you and your friends, scrap and mine resources, craft items, and explore the derelict Hellion solar system with its dark story.
 
 [Join our Discord](https://discord.gg/mwERRgGyTv) to connect with the community and read our guide to [install and play the game](documentation/installation-setup).
 

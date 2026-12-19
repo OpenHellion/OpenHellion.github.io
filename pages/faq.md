@@ -7,7 +7,7 @@ description: "Frequently asked questions about HELLION and OpenHellion. How can 
 
 ### Is HELLION still playable?
 
-Yes, it is possible to play a fully reconstructed version of Zero Gravity's HELLION. While the original has been taken off Steam permanently, OpenHellion is free and open-source, and therefore possible to play without any other requirements specified below. The game is still in pre-release, as was the original, so don't expect a bugless experience. Read our [installation and setup](documentation/installation-setup) guide to get started!
+Yes, it is possible to play HELLION through OpenHellion. While the original has been taken off Steam permanently, OpenHellion is free and open-source, and therefore possible to play without any other requirements. The game is still in pre-release, as was the original, so don't expect a bugfree experience. Read our [installation and setup](documentation/installation-setup) guide to get started!
 
 ### What happened to HELLION?
 
@@ -20,9 +20,9 @@ It's not possible to buy HELLION because the developers shut it down and Steam k
 ## About OpenHellion
 
 ### What is OpenHellion?
-OpenHellion is a fully reverse-engineered reconstruction of HELLION that is non-commercial and free and open-source. We started this project in autumn 2022 to let players that didn't own the original game be able to avoid resellers and Steam family sharing, and play the game directly; we wanted to preserve and develop a game we love for the future.
+OpenHellion is a fully reverse-engineered reconstruction of HELLION that is non-commercial and free and open-source. We started this project in autumn 2022 to let players that didn't own the original game be able to avoid resellers and Steam family sharing, and play the game directly; we wanted to preserve and develop a game we love for the future.  Read more on [our about page](pages/about).
 
-OpenHellion is almost identical to HELLION, but some changes have been made. OpenHellion started by decompiling the latest release of HELLION, and we still use the same rich presence on Discord and Steam. Although we started from the latest release of HELLION, we have rewritten large parts of the codebase, cleaned up bloat, and fixed bugs. We want to continue development and make Zero Gravity's vision for the game a reality.
+OpenHellion is almost identical to HELLION, but some changes have been made. OpenHellion was started by decompiling the latest release of HELLION, and we still use the same rich presence on Discord and Steam. Although we started from the latest release of HELLION, we have rewritten large parts of the codebase, cleaned up bloat, and fixed bugs. We want to continue development and make Zero Gravity's vision for the game a reality.
 
 ### Is OpenHellion free?
 

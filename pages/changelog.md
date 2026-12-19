@@ -49,7 +49,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Fixed differences between server and client in euler angles calculation.
 - Fixed server main loop watcher.
 - Fix orbit teleporting vessel to the other side of the celestial body on flybys.
-- Fixed missing references in scenes.
+- Fixed stabilisation making player immune to depressurisation push.
+- Fixed shaft door, MKII docking door, and SARA's inner door not triggering sounds.
+- Fixed fire extinguisher animations.
+- Fixed self destruct timer not counting.
 - Fixed countless small bugs.
 
 ### Removed
