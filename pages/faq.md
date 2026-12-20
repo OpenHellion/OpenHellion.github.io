@@ -34,13 +34,12 @@ No, OpenHellion has removed all dependencies HELLION had on Steam and Zero Gravi
 
 ### How is OpenHellion different from Hellion Rescue Project?
 
-Before we started OpenHellion, a rescue project called Hellion Rescue Project (HRP) was started to fix HELLION. This project was organised as a proprietary freemium project with a leadership not accepting contributions other than money, and they also require you to own a game that is impossible to buy. OpenHellion is free and open-source, enabling anyone to audit, contribute, fork, or study.
+The Hellion Rescue Project (HRP) was started right after Hellion was taken off Steam and aimed to preserve the game for the existing community. They never wanted to make it possible to play for new players. In addition, they're very hostile to external contributions, and there is little way to audit the code. OpenHellion is free and open-source, enabling anyone to audit, contribute, fork, or study.
 
 Other significant advantages are:
 1. We can take advantage of better technology, for example by using more recent releases of Unity, dotnet, and Wwise, improving performance and enabling new features.
 2. We are not limited by patching the original game binaries, making it significantly easier to make large changes.
-3. This project is open-source and can be forked, edited, studied and audited by anyone.
-4. You can run your own infrastructure, as the project does not depend on the original in any way.
+3. OpenHellion has no requirements for existing infrastructure. There are no main servers that can be shut down.
 
 ### Is OpenHellion legal?
 
