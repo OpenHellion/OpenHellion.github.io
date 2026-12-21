@@ -7,11 +7,11 @@ description: "Frequently asked questions about HELLION and OpenHellion. How can 
 
 ### Is HELLION still playable?
 
-Yes, it is possible to play HELLION through OpenHellion. While the original has been taken off Steam permanently, OpenHellion is free and open-source, and therefore possible to play without any other requirements. The game is still in pre-release, as was the original, so don't expect a bugfree experience. Read our [installation and setup](documentation/installation-setup) guide to get started!
+Yes, it is possible to play HELLION through OpenHellion. While the original has been taken off Steam permanently, OpenHellion is free and open-source, and therefore possible to play without any other requirements. The game is still in pre-release, as was the original, so don't expect a bugfree experience. Read our [installation and setup](/documentation/installation-setup) guide to get started!
 
 ### What happened to HELLION?
 
-The Serbian company Zero Gravity started development on HELLION in 2015, but because of high development costs and diminishing sales, development was stopped in 2019 and the game was finally taken off Steam in March 2020. In 2022, Zero Gravity was dissolved, and the legal status of the game has remained uncertain since. Read more about HELLION's history on [our about page](pages/about).
+The Serbian company Zero Gravity started development on HELLION in 2015, but because of high development costs and diminishing sales, development was stopped in 2019 and the game was finally taken off Steam in March 2020. In 2022, Zero Gravity was dissolved, and the legal status of the game has remained uncertain since. Read more about HELLION's history on [our about page](about).
 
 ### Why can't I buy HELLION on Steam?
 
@@ -53,7 +53,7 @@ It is legal until it isn't. Since there are no legitimate vendors selling the ga
 2. (Optional) [Download the server](https://github.com/OpenHellion/OpenHellion/releases), extract the zip, configure the `.ini` file, run the exe.
 3. Launch the client and add the IP of the server you want to connect to. Local servers show up immediately.
 
-Read our full detailed guide in our [installation & setup page](documentation/installation-setup).
+Read our full detailed guide in our [installation & setup page](/documentation/installation-setup).
 
 ### What are the system requirements?
 
