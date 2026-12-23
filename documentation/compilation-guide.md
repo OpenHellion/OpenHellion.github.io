@@ -33,6 +33,9 @@ git clone https://github.com/OpenHellion/OpenHellion
 This will take some time depending on your internet connection. Do not open the client in Unity yet.
 
 ## 2. Building Unity and Wwise
+
+> If you are on Linux, skip the Wwise installation and apply the changes of the [pull request to replace Wwise with Unity Audio](https://github.com/OpenHellion/OpenHellion/pull/44) onto your own project.
+
 Log in on the Audiokinetic launcher, and open the Unity tab. Locate the `Client` subfolder under the install you downloaded on the last step, and after some time it will appear in the list. Then download the Wwise SDK version required by the project in the `Wwise` tab. Open the Wwise project to test if the Wwise is installed.
 
 > If this doesn't work, you may try to run the Unity editor directly by opening `WorldScene` in the `Client` subfolder.
