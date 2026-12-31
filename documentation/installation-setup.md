@@ -10,7 +10,7 @@ This guide will help you download the game and set up your server.
 ## Minimum requirements
 
 * 3 GB of disk space
-* 6 GB of RAM
+* 4 GB of RAM
 * CPU @ 4 GHz & 4 cores
 * Vulkan or DirectX 11 support
 
@@ -20,9 +20,11 @@ Any relatively modern desktop CPU and graphics card should work. OpenHellion is 
 
 Playing (even singleplayer) requires you to set up a client to play on, and a server for you to connect to, as singleplayer has been removed. You don't need to download the server if you have a friend that can host it for you.
 
-Download the client for your operating system at the [GitHub releases page](https://github.com/OpenHellion/OpenHellion/releases).
+Download the client files for your operating system at the [GitHub releases page](https://github.com/OpenHellion/OpenHellion/releases). Because GitHub has a size limit on its packages, the game is split into two downloads. To open it, download and install [7-Zip](https://www.7-zip.org/), download 001 and 002 into the same folder, and open 001 in 7-Zip.
 
-Extract the downloaded zip-file into its own folder, and run `HELLION.exe` to start the game. Windows will probably show a Microsoft SmartScreen warning when opening Hellion. This is because [we don't pay Microsoft $10 per month](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
+> If you don't want to download 7-Zip, you can rename the files to remove the .001 and .002, and extract them into the same folder. Should work just as fine.
+
+Then simply drag the folder inside that zip-file outside so it becomes a regular folder, and run `HELLION.exe` to start the game. Windows will probably show a Microsoft SmartScreen warning when opening Hellion. This is because [we don't pay Microsoft $10 per month](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
 
 > You may additionally [configure your game](configuring) by adding a `Properties.ini` file in the same folder as `HELLION.exe`.
 

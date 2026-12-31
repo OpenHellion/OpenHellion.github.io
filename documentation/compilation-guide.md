@@ -5,13 +5,13 @@ description: "How to compile OpenHellion's client and server from source by sett
 
 This article will teach you how to compile the game from source to be able to contribute or build your own experience.
 
-This guide is written for Windows. Compiling on Linux does not work because of Wwise, but [this might get fixed in the future.](https://github.com/orgs/OpenHellion/projects/4/views/6)
-
 ## Minimum requirements
 * 30 GB of disk space
 * 16 GB of RAM
+* Windows or Linux x64
 
 Processor and graphics card shouldn't matter much, but it has to at least run Unity; Settings can be modified to increase performance.
+Wwise blocks client compilation on Linux, but [this might get fixed in the future](https://github.com/orgs/OpenHellion/projects/4/views/6).
 
 ## 1. Prerequisites
 Before you start, create an Audiokinetic account and apply for a modding licence on [their website](https://www.audiokinetic.com/en/profile/school/6808/). This is free and you should get your licence within two working days.
@@ -22,9 +22,9 @@ Make sure you also create a Unity account so you can open Unity Hub and editor.
 
 Download and install [Unity Hub](https://unity.com/) and the [Audiokinetic launcher](https://www.audiokinetic.com/en/wwise/overview/) from their official websites. Download the Unity version described on the [OpenHellion git repository](https://github.com/OpenHellion/OpenHellion) using Unity Hub.
 
-Download the source from [https://github.com/OpenHellion/OpenHellion](https://github.com/OpenHellion/OpenHellion) into a folder you choose.
+Download the [latest version of dotnet 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and install it.
 
-Simplest is to use execute following command in the folder you with to build the client and the server (needs [Git](https://git-scm.com/)).
+Download the source from [https://github.com/OpenHellion/OpenHellion](https://github.com/OpenHellion/OpenHellion) into a folder you choose. Simplest is to use execute following command in the folder you with to build the client and the server (needs [Git](https://git-scm.com/)):
 
 ```sh
 git clone https://github.com/OpenHellion/OpenHellion
@@ -32,7 +32,7 @@ git clone https://github.com/OpenHellion/OpenHellion
 
 This will take some time depending on your internet connection. Do not open the client in Unity yet.
 
-## 2. Building Unity and Wwise
+## 2. Setting up Wwise
 
 > If you are on Linux, skip the Wwise installation and apply the changes of the [pull request to replace Wwise with Unity Audio](https://github.com/OpenHellion/OpenHellion/pull/44) onto your own project.
 
@@ -48,8 +48,11 @@ Open the project in Wwise, set your platform in the dropdown in the upper-left c
 
 Finally, open the Unity editor using the Audiokinetic launcher. This will take some time depending on the speed of your computer because this step imports all files and compiles the code, something that will increase the size of your installation.
 
-## 3. Building the server (works on linux)
-Download the [latest version of dotnet 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and install it.
+## 3. Building client and server
+
+To build a release build, run `dotnet run BuildRelease.cs` in the OpenHellion folder. This builds the client and server for you.
+
+You can alternatively build the client and server in debug mode manually. This is as simple as opening the client
 
 Run the server using `dotnet run` in the `Server` folder, located inside of the `OpenHellion` folder you downloaded in step 1. Dependencies should be installed by itself, which will cause the first compile to be slow.
 

@@ -61,7 +61,7 @@ Any relatively modern computer should run the game fine. Having a dedicated grap
 
 Minimum requirements:
 * 3 GB of disk space
-* 6 GB of RAM
+* 4 GB of RAM
 * CPU @ 4 GHz & 4 cores
 * Vulkan or DirectX 11 support
 
